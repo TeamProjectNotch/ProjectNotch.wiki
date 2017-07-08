@@ -12,8 +12,10 @@ We currently use Unity 5.6.1. Please make sure you have exactly that.
 
 Clone the repo to your machine. That should be it. 🙂
 
-**Note**: the current development branch is (temporarily) `master`. In the (very near) future we'll use `develop` for, well, development, with `master` reserved for stable versions of the game.
-
 ## Contributing
+
+`master` is for stable versions.
+`develop` is for active development.
+feature branches for major features. Branch from `develop`, branch back into it.
 
 A guide to the project architecture coming soon.
