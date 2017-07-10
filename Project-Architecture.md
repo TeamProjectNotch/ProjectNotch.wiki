@@ -24,6 +24,23 @@ This is a player character:
 
 Notice how both entities are of the same type, but represent completely different *things* just by having different components.
 
+### Contexts
+
+In Entitas, groups of entities are managed by **contexts**. There are different context types, like `GameContext` and `NetworkingContext`. There are different entity types corresponding to types of their contexts: `GameEntity`, `NetworkingEntity`. This division makes it possible to have different component types be available on some entity types and not others, which reduces the memory footprint of each entity.
+
+A `GameContext` contains entities which represent things in the game world like player characters, guns, bullets etc. Things which have components such as `TransformComponent`, `RigidbodyStateComponent` etc.
+
+A `NetworkingContext` contains entities which represent things like connections. Components such as `ConnectionComponent`, `IncomingMessageQueue`, `OutgoingMessageQueue`.
+
+Contexts are accessible from a singleton `Contexts` object:
+
+```cs
+var contexts = Contexts.sharedInstance;
+
+GameContext game = contexts.game;
+NetworkingContext networking = contexts.networking;
+```
+
 ## The Logic
 
 To be written... 
