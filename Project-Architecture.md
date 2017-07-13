@@ -45,6 +45,8 @@ NetworkingContext networking = contexts.networking;
 
 Contexts provide lots of handy functionality for querying and tracking entities.
 
+Here's a [blogpost](https://medium.com/@icex33/why-components-need-different-context-types-in-entitas-csharp-e12e0aee9a67) which explains the need for different contexts.
+
 ## The Logic
 
 To be written... 
